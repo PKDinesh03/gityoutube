@@ -2,3 +2,5 @@ this is my first line.
 Adding a new line in myfile.
 hello Dinesh Saranya.
 hello murugan
+i love you murugan
+i love you saranya
